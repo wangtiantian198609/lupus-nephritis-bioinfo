@@ -1,0 +1,4 @@
+出处,模型与估计机制,脚本 / 存档,证据等级
+本条 ②,折内重做 DEG → WGCNA → LASSO（alpha = 1），5 折折外预测 pooled,脚本 14；训练集55例_5折CV严格无泄露结果.csv,正式性能估计
+③,同上但模块来自全训练集 WGCNA（半泄露），双 lambda 标准退化排查,脚本 15；repro_smoke/15_cv_dual_lambda_check_console.txt,不作性能估计
+主表 3-5 OOB 列,随机森林在全训练集 55 例上的袋外自助法（ntree = 1000、mtry = 16，OOB error = 0.0182）,脚本 24；RF_OOB误差率.txt,训练内自助法估计

@@ -1,0 +1,3 @@
+"score","n_LN","n_KC","AUC_obs","mixed_CI_lo","mixed_CI_hi","strat_CI_lo","strat_CI_hi"
+"s268",14,7,1,1,1,1,1
+"s5",14,7,0.8878,0.6731,1,0.6939,1

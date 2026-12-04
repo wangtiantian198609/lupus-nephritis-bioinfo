@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+*.rds
+
+# Large intermediates and raw-derived matrices (never commit)
+*.rds
+*.RData
+*_matrix.csv
+*_matrix.txt.gz
+*_family.soft.gz
+*.annot.gz
+AMP_SLE_seurat_with_scores.rds
+sc_tf_aucell_activity.csv
+GSE127797_GPL24299_41LNglom_expr*.csv
+disease_GSE*_matrix.csv
+
+# Exploratory / temporary artifacts
+*_round*.json
+*_hits.json
+*_candidates.json
+*_report.txt
+_report.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Personal or unpublished material
+*_private*
+*_未发表*

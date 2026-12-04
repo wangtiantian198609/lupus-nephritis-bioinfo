@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and this archive."
+title: "Reproducible analysis code for a 268-gene immune-interferon transcriptional signature in lupus nephritis"
+abstract: >-
+  Analysis code for deriving, validating and biologically anchoring a 268-gene immune-interferon
+  transcriptomic signature for lupus nephritis, and its 5-gene minimal version
+  (IFI44, ISG20, GATA3, PARP12, TGFBI). Includes batch correction, differential expression,
+  WGCNA co-expression modules, protein-protein interaction hub identification, LASSO and random
+  forest modelling, leakage-free nested cross-validation, multi-cohort disease-specificity testing,
+  immune infiltration and regulated cell-death panoramas, single-cell localisation in the AMP-SLE
+  kidney atlas, transcription-factor network inference, molecular subtyping and treatment-response
+  dynamics. Verified on R 4.5.3.
+authors:
+  - family-names: "Wang"
+    given-names: "Tiantian"
+    affiliation: "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei 230022, Anhui, China; Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Su"
+    given-names: "Datian"
+    affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Ran"
+    given-names: "Rongli"
+    affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Liu"
+    given-names: "Weiwei"
+    affiliation: "Department of Rheumatology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Sun"
+    given-names: "Wenwen"
+    affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Feng"
+    given-names: "Lingling"
+    affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+  - family-names: "Qian"
+    given-names: "Yinfeng"
+    affiliation: "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei 230022, Anhui, China"
+version: 1.0.0
+date-released: "2026-10-19"
+license: MIT
+repository-code: "https://github.com/wangtiantian198609/lupus-nephritis-bioinfo"
+keywords:
+  - lupus nephritis
+  - transcriptional signature
+  - biomarker
+  - WGCNA
+  - machine learning
+  - reproducible research
+preferred-citation:
+  type: article
+  title: "A 268-gene immune-interferon transcriptional signature for lupus nephritis"
+  journal: "Journal of Translational Medicine"
+  year: 2026
+  authors:
+    - family-names: "Wang"
+      given-names: "Tiantian"
+      affiliation: "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei 230022, Anhui, China; Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Su"
+      given-names: "Datian"
+      affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Ran"
+      given-names: "Rongli"
+      affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Liu"
+      given-names: "Weiwei"
+      affiliation: "Department of Rheumatology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Sun"
+      given-names: "Wenwen"
+      affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Feng"
+      given-names: "Lingling"
+      affiliation: "Department of Radiology, The Second Affiliated Hospital of Shandong First Medical University, Tai'an 271000, Shandong, China"
+    - family-names: "Qian"
+      given-names: "Yinfeng"
+      affiliation: "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei 230022, Anhui, China"

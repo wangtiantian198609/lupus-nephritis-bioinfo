@@ -1,0 +1,3 @@
+"subset","n_gene","n_case","n_ctrl","AUC_obs","CI_lo","CI_hi","wilcox_p"
+"up",243,14,7,1,1,1,1.72e-05
+"down",14,14,7,0.9592,0.8673,1,0.0002064

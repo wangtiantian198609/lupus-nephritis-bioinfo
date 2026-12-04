@@ -1,0 +1,3 @@
+lambda 标准,非零系数基因数,基因
+lambda.min,12,（见 lasso_coef_lambda_min.csv）
+lambda.1se,9,GATA3、PDE4B、IFI44、CALHM2、TGFBI、CCND1、ISG20、PARP12、TCF4
