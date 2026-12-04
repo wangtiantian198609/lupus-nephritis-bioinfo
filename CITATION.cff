@@ -33,19 +33,19 @@ authors:
     given-names: "Yinfeng"
     affiliation: "Department of Radiology, The First Affiliated Hospital of Anhui Medical University, Hefei 230022, Anhui, China"
 version: 1.0.0
-date-released: "2026-10-19"
+date-released: "2026-12-04"
 license: MIT
 repository-code: "https://github.com/wangtiantian198609/lupus-nephritis-bioinfo"
 keywords:
   - lupus nephritis
   - transcriptional signature
-  - biomarker
+  - disease specificity
   - WGCNA
   - machine learning
   - reproducible research
 preferred-citation:
   type: article
-  title: "A 268-gene immune-interferon transcriptional signature for lupus nephritis"
+  title: "A glomerular immune–interferon gene signature in lupus nephritis: multi-cohort validation and decline after treatment"
   journal: "Journal of Translational Medicine"
   year: 2026
   authors:

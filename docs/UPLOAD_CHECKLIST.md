@@ -50,7 +50,7 @@ git remote add origin https://github.com/<用户名>/<仓库名>.git   # 先在�
 git push -u origin main
 ```
 
-建仓时建议：**Public**（Zenodo 归档要求公开仓库才能抓取）+ 描述填 manuscript companion 一句 + Topics 填 `lupus-nephritis, transcriptomics, biomarker, WGCNA, reproducible-research`。
+建仓时建议：**Public**（Zenodo 归档要求公开仓库才能抓取）+ 描述填 manuscript companion 一句 + Topics 填 `lupus-nephritis, transcriptomics, disease-specificity, WGCNA, reproducible-research`。
 
 ---
 
